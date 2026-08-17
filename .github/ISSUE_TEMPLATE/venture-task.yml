@@ -1,0 +1,64 @@
+name: Venture task
+description: Track delivery work for a D71 venture or internal operating task.
+title: "[Task] "
+labels:
+  - type:task
+body:
+  - type: dropdown
+    id: venture
+    attributes:
+      label: Venture
+      options:
+        - Axiom
+        - Compute Markets
+        - D71
+        - D71 Studio
+        - Edisyl
+        - Mandate
+        - Maverick
+        - Shared operations
+    validations:
+      required: true
+  - type: dropdown
+    id: work_type
+    attributes:
+      label: Work type
+      options:
+        - Delivery
+        - Operations
+        - Procurement
+        - TPRM
+        - Legal
+        - Recruiting
+        - Product tooling
+    validations:
+      required: true
+  - type: input
+    id: requestor
+    attributes:
+      label: Requestor
+      placeholder: Name of the person asking for the work
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Proposed owner
+      placeholder: Name of the person expected to drive the work
+  - type: input
+    id: due_date
+    attributes:
+      label: Due date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Definition of done
+      description: State the decision, deliverable, or approval that closes the task.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes and dependencies
+      description: Capture links, blockers, or external follow-ups.

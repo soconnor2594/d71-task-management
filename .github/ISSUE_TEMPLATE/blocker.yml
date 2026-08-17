@@ -1,0 +1,40 @@
+name: Blocker
+description: Escalate a blocked task that needs decision or intervention.
+title: "[Blocker] "
+labels:
+  - type:blocker
+body:
+  - type: input
+    id: affected_issue
+    attributes:
+      label: Affected issue
+      placeholder: "#123"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: What is blocked?
+    validations:
+      required: true
+  - type: textarea
+    id: needed
+    attributes:
+      label: What decision or action is needed?
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Escalation owner
+      placeholder: Person expected to resolve or route the blocker

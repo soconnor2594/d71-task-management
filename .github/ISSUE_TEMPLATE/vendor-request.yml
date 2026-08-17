@@ -1,0 +1,79 @@
+name: Vendor request
+description: Track a vendor or tool request moving through TPRM, procurement, legal, or approval.
+title: "[Vendor] "
+labels:
+  - type:vendor-request
+body:
+  - type: dropdown
+    id: venture
+    attributes:
+      label: Venture
+      options:
+        - Axiom
+        - Compute Markets
+        - D71
+        - D71 Studio
+        - Edisyl
+        - Edisyl / D71
+        - Mandate
+        - Maverick
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor
+      placeholder: Vendor or product name
+    validations:
+      required: true
+  - type: input
+    id: requestor
+    attributes:
+      label: Requestor
+      placeholder: Name of the person asking for the vendor
+    validations:
+      required: true
+  - type: dropdown
+    id: assignment
+    attributes:
+      label: Current assignment
+      options:
+        - Amanda
+        - Marc
+        - Maithili
+        - Sean
+        - Unassigned
+    validations:
+      required: true
+  - type: dropdown
+    id: gateway
+    attributes:
+      label: Entered into Gateway?
+      options:
+        - "Yes"
+        - "No"
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: engagement_id
+    attributes:
+      label: TPRM engagement ID
+      placeholder: D00000000_Other0
+  - type: input
+    id: cpr
+    attributes:
+      label: CPR number
+      placeholder: CPR0012345
+  - type: input
+    id: function
+    attributes:
+      label: Function
+      placeholder: Document repository, recruiting, CRM, etc.
+  - type: textarea
+    id: status
+    attributes:
+      label: Current status and next action
+      description: Include approvals, blockers, or who needs to move next.
+    validations:
+      required: true
